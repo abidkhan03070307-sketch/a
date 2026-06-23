@@ -1,0 +1,6 @@
+{
+  "name": "Online Examination System",
+  "description": "An enterprise-grade, secure React and Express full-stack Online Examination System with live cheating detection, full student and exam management, auto-saving, and a downloadable PHP & MySQL XAMPP package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

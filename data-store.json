@@ -1,0 +1,257 @@
+{
+  "admins": [
+    {
+      "id": "ADM001",
+      "name": "System Administrator",
+      "email": "admin@exam.com",
+      "status": "Active"
+    }
+  ],
+  "students": [
+    {
+      "id": "STU001",
+      "regNumber": "REG-2026-001",
+      "name": "Abid Khan",
+      "fatherName": "Zahid Khan",
+      "cnic": "37405-1234567-1",
+      "email": "abidkhan03070307@gmail.com",
+      "phone": "+92 300 1234567",
+      "gender": "Male",
+      "class": "BSCS-8",
+      "department": "Computer Science",
+      "address": "House 123-A, Sector F-11, Islamabad",
+      "status": "Active",
+      "profileImage": ""
+    },
+    {
+      "id": "STU002",
+      "regNumber": "REG-2026-002",
+      "name": "Ayesha Malik",
+      "fatherName": "Saleem Malik",
+      "cnic": "37405-7654321-2",
+      "email": "ayesha@exam.com",
+      "phone": "+92 312 9876543",
+      "gender": "Female",
+      "class": "BSCS-8",
+      "department": "Computer Science",
+      "address": "DHA Phase 6, Lahore",
+      "status": "Active",
+      "profileImage": ""
+    }
+  ],
+  "exams": [
+    {
+      "id": "EX001",
+      "title": "Midterm: Introduction to Artificial Intelligence",
+      "subject": "Artificial Intelligence",
+      "description": "Covers search algorithms, classical AI, logic systems, machine learning paradigms, and neural networks introduction. Multiple formats of questions including MCQ, T/F, short and long answers.",
+      "examDate": "2026-06-25",
+      "startTime": "09:00",
+      "endTime": "21:00",
+      "duration": 15,
+      "totalMarks": 30,
+      "passingMarks": 15,
+      "negativeMarking": 0.25,
+      "status": "Published"
+    },
+    {
+      "id": "EX002",
+      "title": "Quiz: Advanced Computer Networks & TCP/IP",
+      "subject": "Computer Networks",
+      "description": "Quick evaluation test of subnetting, routing protocols (OSPF, BGP), TCP flow control, congestion window mechanisms, and application layers.",
+      "examDate": "2026-06-28",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "duration": 20,
+      "totalMarks": 20,
+      "passingMarks": 10,
+      "negativeMarking": 0,
+      "status": "Published"
+    },
+    {
+      "id": "EX003",
+      "title": "Diagnostic: Basic Mathematics & Calculus",
+      "subject": "Calculus",
+      "description": "Practice exam exploring limits, derivatives, integrals, and coordinate geometry concepts.",
+      "examDate": "2026-06-20",
+      "startTime": "08:00",
+      "endTime": "16:00",
+      "duration": 12,
+      "totalMarks": 20,
+      "passingMarks": 10,
+      "negativeMarking": 0.5,
+      "status": "Archived"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q101",
+      "examId": "EX001",
+      "type": "MCQ",
+      "questionText": "Who is widely considered the father of Artificial Intelligence?",
+      "options": {
+        "A": "John McCarthy",
+        "B": "Alan Turing",
+        "C": "Marvin Minsky",
+        "D": "Arthur Samuel"
+      },
+      "correctAnswer": "A",
+      "marks": 4
+    },
+    {
+      "id": "Q102",
+      "examId": "EX001",
+      "type": "MCQ",
+      "questionText": "Which search algorithm is optimal and complete when path costs are equal or non-decreasing?",
+      "options": {
+        "A": "Depth-First Search (DFS)",
+        "B": "Breadth-First Search (BFS)",
+        "C": "Greedy Best-First Search",
+        "D": "Hill Climbing Search"
+      },
+      "correctAnswer": "B",
+      "marks": 4
+    },
+    {
+      "id": "Q103",
+      "examId": "EX001",
+      "type": "MCQ",
+      "questionText": "In neural networks, what function is commonly used to introduce non-linearity by bounding output between 0 and 1?",
+      "options": {
+        "A": "Linear Identity",
+        "B": "ReLU (Rectified Linear Unit)",
+        "C": "Sigmoid Function",
+        "D": "Softmax Layer"
+      },
+      "correctAnswer": "C",
+      "marks": 4
+    },
+    {
+      "id": "Q104",
+      "examId": "EX001",
+      "type": "TF",
+      "questionText": "Supervised Learning involves training a model using input data that has been pre-labeled with correct target outcomes.",
+      "correctAnswer": "True",
+      "marks": 4
+    },
+    {
+      "id": "Q105",
+      "examId": "EX001",
+      "type": "SHORT",
+      "questionText": "Briefly explain the main difference between Supervised Learning and Unsupervised Learning.",
+      "correctAnswer": "Supervised uses labeled data (has targets); Unsupervised deals with unlabeled data (finds patterns).",
+      "marks": 6
+    },
+    {
+      "id": "Q106",
+      "examId": "EX001",
+      "type": "LONG",
+      "questionText": "Explain the 'Turing Test' proposed by Alan Turing. In your opinion, what are its major limitations as a benchmark for determining true machine intelligence?",
+      "correctAnswer": "Imitation game separating human, computer, and interrogator. Key limits are Chinese Room argument, focusing on behavior instead of consciousness, and lack of spatial/emotional testing.",
+      "marks": 8
+    },
+    {
+      "id": "Q201",
+      "examId": "EX002",
+      "type": "MCQ",
+      "questionText": "Which IP address block is fully reserved for loopback state testing?",
+      "options": {
+        "A": "10.0.0.0/8",
+        "B": "127.0.0.0/8",
+        "C": "192.168.0.0/16",
+        "D": "224.0.0.0/4"
+      },
+      "correctAnswer": "B",
+      "marks": 5
+    },
+    {
+      "id": "Q202",
+      "examId": "EX002",
+      "type": "MCQ",
+      "questionText": "Which protocol operates at the Transport Layer of the OSI stack?",
+      "options": {
+        "A": "IP (Internet Protocol)",
+        "B": "HTTP (Hypertext Transfer Protocol)",
+        "C": "TCP (Transmission Control Protocol)",
+        "D": "DNS (Domain Name System)"
+      },
+      "correctAnswer": "C",
+      "marks": 5
+    },
+    {
+      "id": "Q203",
+      "examId": "EX002",
+      "type": "TF",
+      "questionText": "The DNS (Domain Name System) primarily maps human-readable domain names to numerical IP addresses.",
+      "correctAnswer": "True",
+      "marks": 5
+    },
+    {
+      "id": "Q204",
+      "examId": "EX002",
+      "type": "SHORT",
+      "questionText": "What is the purpose of the three-way handshake in TCP/IP connections?",
+      "correctAnswer": "Establish host parameters, synchronize sequence numbers (SYN, SYN-ACK, ACK), and setup network buffers.",
+      "marks": 5
+    }
+  ],
+  "attempts": [],
+  "results": [
+    {
+      "id": "R001",
+      "studentId": "STU002",
+      "studentName": "Ayesha Malik",
+      "regNumber": "REG-2026-002",
+      "className": "BSCS-8",
+      "deptName": "Computer Science",
+      "examId": "EX003",
+      "examTitle": "Diagnostic: Basic Mathematics & Calculus",
+      "subjectName": "Calculus",
+      "attemptId": "ATT001",
+      "obtainedMarks": 17,
+      "totalMarks": 20,
+      "percentage": 85,
+      "grade": "A",
+      "status": "Pass",
+      "examDate": "2026-06-20"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "N001",
+      "title": "Welcome to Exam Portal",
+      "message": "The enterprise university examination portal is now live. Complete your profiles, upload avatars, and check for scheduled examinations.",
+      "type": "System",
+      "timestamp": "2026-06-23T08:00:00Z",
+      "isRead": false
+    },
+    {
+      "id": "N002",
+      "title": "Upcoming Midterm Exam",
+      "message": "Midterm: Introduction to Artificial Intelligence has been published and scheduled for June 25th, available from 09:00 AM.",
+      "type": "New Exam",
+      "timestamp": "2026-06-23T09:12:00Z",
+      "isRead": false
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "L-1782216395320-516",
+      "userId": "STU001",
+      "userName": "Abid Khan",
+      "userRole": "Student",
+      "action": "Student Login",
+      "details": "Access authorized via student ID registration.",
+      "timestamp": "2026-06-23T12:06:35.320Z"
+    },
+    {
+      "id": "L001",
+      "userId": "ADM001",
+      "userName": "System Administrator",
+      "userRole": "Admin",
+      "action": "Database Initialization",
+      "details": "Database structures seeded with initial schools, student entries, Calculus midterm historical grades, and test suites.",
+      "timestamp": "2026-06-23T03:27:17Z"
+    }
+  ]
+}
